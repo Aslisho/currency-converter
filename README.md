@@ -16,13 +16,14 @@ Built with pure HTML, CSS, JavaScript, and a Python script for fetching live rat
 
 ## Features
 
-- 💰 **8 currencies** — TJS, RUB, UZS, KZT, USD, EUR, GBP, CNY
-- ⚡ **Instant conversion** — updates as you type
-- 🔄 **Swap button** — flip from/to currencies in one click
-- 📊 **Rates grid** — see all rates vs USD at a glance
-- 🐍 **Python rate fetcher** — run `fetch_rates.py` for live rates
-- 📱 **Fully responsive** — works on mobile and desktop
-- 🌐 **Works offline** — built-in fallback rates if no internet
+- 💰 **16 currencies** — TJS, RUB, UZS, KZT, KGS, AFN, AZN, USD, EUR, GBP, CNY, TRY, AED, SAR, INR, JPY
+- ⚡ **Live rates in the browser** — loaded from ExchangeRate-API when the page opens, cached for offline use
+- 🗓️ **Daily snapshot** — a GitHub Action runs `fetch_rates.py` every day and commits `rates.json` as a backup
+- 🧮 **Arithmetic in the amount field** — type `250*4` or `(1200+300)/2`
+- 📋 **Every currency at once** — see the amount in all 16 currencies; tap one to make it the target
+- 🔗 **Shareable links** — the amount and pair live in the URL; copy the result or the link in one tap
+- 🌐 **Tajik, Russian and English interface**
+- 📱 **Responsive** — built for phones first
 
 ---
 
