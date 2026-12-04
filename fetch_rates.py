@@ -17,11 +17,11 @@ API used: https://open.er-api.com (free, no API key needed)
 
 import json
 import requests
-from datetime import datetime
+from datetime import datetime, timezone
 
 
 # ── Currencies we care about ──────────────────────────────────────────────────
-CURRENCIES = ["USD", "TJS", "RUB", "UZS", "KZT", "AFN", "AZN", "EUR", "GBP", "TRY", "AED", "SAR", "INR", "CNY", "JPY"]
+CURRENCIES = ["USD", "TJS", "RUB", "UZS", "KZT", "KGS", "AFN", "AZN", "EUR", "GBP", "TRY", "AED", "SAR", "INR", "CNY", "JPY"]
 
 # ── Free API endpoint (USD base, no key needed) ───────────────────────────────
 API_URL = "https://open.er-api.com/v6/latest/USD"
@@ -52,7 +52,7 @@ def fetch_rates():
                 print(f"  ✗ {currency}: not found in API response")
 
         # Add a timestamp so the app can show "last updated"
-        filtered["_updated"] = datetime.now().strftime("%Y-%m-%d %H:%M UTC")
+        filtered["_updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
         return filtered
 
